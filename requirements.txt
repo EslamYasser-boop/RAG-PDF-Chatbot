@@ -1,8 +1,10 @@
-streamlit
+
+streamlit>=1.36
+requests
+chromadb
+folium
+streamlit-folium
 pypdf
 sentence-transformers
-chromadb
-google-genai
+groq
 numpy
-torch
-import folium
